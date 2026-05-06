@@ -1,0 +1,46 @@
+/* ============================================================
+   Elite Recovery Wellness — Commercial nav item teal styling
+   For Empire theme v12.0.0 (Pixel Union)
+   Verified against snippets/navlist.liquid + mobile-nav-list.liquid
+
+   WHERE TO PASTE:
+   Online Store → Themes → [draft theme] → Customize
+   → Theme Settings → Custom CSS → paste below → Save
+
+   HOW IT WORKS:
+   Empire wraps each top-level nav item in
+       <li class="navmenu-item navmenu-id-{{ handle }}">
+   where {{ handle }} = the title lowercased with hyphens.
+   The link inside uses class "navmenu-link". For items with
+   dropdowns the link is rendered as <summary> inside <details>,
+   but the .navmenu-link class is identical.
+
+   This selector targets the Commercial parent only — children
+   inside the dropdown stay default color.
+
+   The same classes are used in the mobile drawer
+   (snippets/mobile-nav-list.liquid line 53), so this single
+   block styles both desktop and mobile correctly.
+
+   IF THE NAV ITEM TITLE IS "Commercial" the handle is
+   "commercial". If it ever gets renamed to e.g. "Commercial B2B"
+   the handle becomes "commercial-b2b" and you must update
+   the selector below.
+   ============================================================ */
+
+/* Commercial top-level link — teal */
+li.navmenu-id-commercial > a.navmenu-link,
+li.navmenu-id-commercial > details > summary.navmenu-link {
+  color: #1a9e90 !important;
+}
+
+li.navmenu-id-commercial > a.navmenu-link:hover,
+li.navmenu-id-commercial > details > summary.navmenu-link:hover,
+li.navmenu-id-commercial > details[open] > summary.navmenu-link {
+  color: #6dd0c2 !important;
+}
+
+/* Optional: chevron icon next to Commercial in teal */
+li.navmenu-id-commercial .navmenu-icon svg {
+  fill: #1a9e90 !important;
+}

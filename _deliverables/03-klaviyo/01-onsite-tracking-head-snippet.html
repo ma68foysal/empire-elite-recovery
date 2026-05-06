@@ -1,0 +1,24 @@
+<!-- ============================================================
+     Klaviyo onsite tracking — paste into theme's <head>
+
+     WHERE TO PASTE:
+     Online Store → Themes → [draft theme] → Edit code
+     → layout/theme.liquid → find the </head> tag
+     → paste this block IMMEDIATELY ABOVE </head> → Save
+
+     STEP BEFORE PASTING:
+     Replace YOUR_KLAVIYO_PUBLIC_API_KEY below with the actual
+     6-character public key from:
+     Klaviyo → Account → Settings → API Keys → Public API Key
+     (it looks like e.g. ABC123 — case-sensitive, no quotes)
+
+     Once this script is on every page, the form-handler JS in
+     each B2B page can call window._learnq.push() to identify
+     leads and fire the "Submitted B2B Quote" event.
+     ============================================================ -->
+
+<!-- Klaviyo onsite tracking -->
+<script async type="text/javascript" src="https://static.klaviyo.com/onsite/js/klaviyo.js?company_id=YOUR_KLAVIYO_PUBLIC_API_KEY"></script>
+<script>
+  var _learnq = _learnq || [];
+</script>

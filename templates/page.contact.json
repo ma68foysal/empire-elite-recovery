@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "dynamic_rich_text_TYTEYU": {
+      "type": "dynamic-rich-text",
+      "disabled": true,
+      "name": "t:sections.rich_text.presets.rich_text.name",
+      "settings": {
+        "width": "regular",
+        "title": "Get In Touch",
+        "text": "<p>Have questions? Simply fill out the form below, and we'll respond within 1 business day. Need assistance sooner? Our team is available Monday-Friday from 9am to 5pm EST via email and phone.<br/><br/>ELITE RECOVERY WELLNESS<br/><br/>Phone: <a href=\"tel:+16025366593\" target=\"_blank\">+1 (602) 536-6593<br/><br/></a>Hours: Monday-Friday 9am-5pm EST<br/><br/>Email: <a href=\"mailto:sales@eliterecoverywellness.com\" title=\"mailto:sales@eliterecoverywellness.com\">sales@eliterecoverywellness.com<br/><br/></a>Business Address: 9393 N. 90th Street, Suite 102 #122<br/>Scottsdale, AZ 85258</p>",
+        "heading_size": "large",
+        "text_alignment": "center"
+      }
+    },
+    "main": {
+      "type": "page-contact",
+      "settings": {}
+    }
+  },
+  "order": [
+    "dynamic_rich_text_TYTEYU",
+    "main"
+  ]
+}

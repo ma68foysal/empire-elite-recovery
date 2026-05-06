@@ -1,0 +1,74 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "dynamic_custom_liquid_KDaymN": {
+      "type": "dynamic-custom-liquid",
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "custom_liquid": "{% comment %} Authorized Dealer Footer Statement {% endcomment %}\n<div style=\"text-align: center; padding: 12px 20px;\">\n  <p style=\"font-style: italic; font-size: 16px; color: #121212; margin: 0;\">\n    Elite Recovery Wellness is an authorized dealer of all brands carried on this site. All products include full manufacturer warranty.  Products are intended for wellness and lifestyle purposes and are not intended to diagnose, treat, cure, or prevent any disease.\n  </p>\n</div>\n\n<p style=\"font-style: italic; font-size: 16px; color: #121212; text-align: center; margin-top: 8px;\">\n  Compare-at prices reflect supplier MSRP. <a href=\"/pages/pricing-policy\" style=\"color: #121212; text-decoration: underline;\">Learn more about our pricing.</a>\n</p>"
+      }
+    },
+    "footer": {
+      "type": "static-footer",
+      "blocks": {
+        "social_accounts_8Ca4UX": {
+          "type": "social_accounts",
+          "settings": {}
+        },
+        "static-footer-0": {
+          "type": "menu",
+          "settings": {
+            "menu": "main-menu"
+          }
+        },
+        "1498182586280": {
+          "type": "menu",
+          "settings": {
+            "menu": "customer-service"
+          }
+        },
+        "menu_G39Wqm": {
+          "type": "menu",
+          "settings": {
+            "menu": "shop"
+          }
+        },
+        "rich_text_VDQMCM": {
+          "type": "rich_text",
+          "settings": {
+            "title": "Company Information",
+            "text": "<p>Elite Recovery Wellness is a brand operated by RainTech Digital Marketing LLC<br/><br/><strong>Business Registration Number (EIN)</strong>: <br/>85-4266493</p><p><strong>Email:</strong> support@eliterecoverywellness.com</p><p><strong>Phone:</strong> <br/><a href=\"tel:+1%20(602)%20536-6593\">+1 (602) 536-6593</a></p><p><strong>Address:</strong> <br/>18145 W Carol Ave<br/>Waddell, AZ 85355</p><p><strong>Customer Support Availability: <br/></strong>Monday - Friday: 9:00 AM - 5:00 PM (GMT-07:00)</p>"
+          }
+        }
+      },
+      "block_order": [
+        "social_accounts_8Ca4UX",
+        "static-footer-0",
+        "1498182586280",
+        "menu_G39Wqm",
+        "rich_text_VDQMCM"
+      ],
+      "settings": {
+        "show_follow_on_shop": true,
+        "payment_icons": true,
+        "show_locale_selector": false,
+        "show_currency_selector": false,
+        "additional_menu": "footer"
+      }
+    }
+  },
+  "order": [
+    "dynamic_custom_liquid_KDaymN",
+    "footer"
+  ]
+}

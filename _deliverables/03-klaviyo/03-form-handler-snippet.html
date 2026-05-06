@@ -1,0 +1,155 @@
+<!-- ============================================================
+     Klaviyo form handler — paste at the END of each B2B page's
+     Custom Liquid block (right before the closing </body> would go).
+
+     This block does THREE things:
+       1. Wraps the existing .quote-form div in a real <form> tag
+          (the original HTML is just divs — no submission happens).
+          We do this with JS at runtime, so the original HTML is
+          left untouched.
+       2. Adds name="" attributes to every input/select/textarea
+          and a hidden form_source field.
+       3. On submit: stops the default action, identifies the lead
+          in Klaviyo via _learnq, fires "Submitted B2B Quote", and
+          replaces the form HTML with a success message.
+
+     CHANGE THE form_source VALUE for each of the 4 pages:
+        Commercial   → form_source = "commercial"
+        Gyms         → form_source = "gyms"
+        Clinics      → form_source = "clinics"
+        Homebuilders → form_source = "homebuilders"
+
+     IMPORTANT: this script assumes the Klaviyo onsite tracking
+     <script> from 01-onsite-tracking-head-snippet.html is loaded
+     in <head> on every page. Without that, _learnq stays a noop
+     and the form will appear to succeed but no data reaches Klaviyo.
+     ============================================================ -->
+
+<script>
+(function() {
+  // CHANGE THIS PER PAGE: "commercial" | "gyms" | "clinics" | "homebuilders"
+  var FORM_SOURCE = 'commercial';
+
+  // Map from label text → Klaviyo profile property name.
+  // The keys MUST match the <label> text inside .form-field exactly.
+  var LABEL_TO_NAME = {
+    'First Name *': 'first_name',
+    'Last Name *': 'last_name',
+    'Business Email *': 'business_email',
+    'Phone': 'phone',
+    'Phone Number': 'phone',
+    'Company / Facility Name *': 'company_name',
+    'Company / Firm Name *': 'company_name',
+    'Practice / Clinic Name *': 'company_name',
+    'Facility Name *': 'company_name',
+    'Facility Type *': 'facility_type',
+    'Practice Type *': 'practice_type',
+    'Project Type *': 'project_type',
+    'Equipment Category *': 'primary_interest',
+    'Primary Equipment Interest *': 'primary_interest',
+    'Number of Treatment Rooms': 'project_volume',
+    'Number of Units Needed': 'project_volume',
+    'Number of Homes / Projects': 'project_volume',
+    'Estimated Budget Range': 'budget_range',
+    'Project Details': 'project_details'
+  };
+
+  function init() {
+    var formWrap = document.querySelector('.quote-form');
+    if (!formWrap) return;
+    if (formWrap.dataset.wired === '1') return; // idempotent
+    formWrap.dataset.wired = '1';
+
+    // Wrap all form fields inside a real <form>
+    var form = document.createElement('form');
+    form.id = 'b2b-quote-form-' + FORM_SOURCE;
+    form.setAttribute('novalidate', '');
+    while (formWrap.firstChild) {
+      form.appendChild(formWrap.firstChild);
+    }
+    formWrap.appendChild(form);
+
+    // Add name="" attributes derived from the <label> text
+    form.querySelectorAll('.form-field').forEach(function(field) {
+      var label = field.querySelector('label');
+      var input = field.querySelector('input, select, textarea');
+      if (!label || !input) return;
+      var labelText = label.textContent.trim();
+      var nameAttr = LABEL_TO_NAME[labelText];
+      if (nameAttr && !input.hasAttribute('name')) {
+        input.setAttribute('name', nameAttr);
+      }
+      // Light validation marker
+      if (labelText.indexOf('*') !== -1) {
+        input.setAttribute('required', '');
+      }
+    });
+
+    // Hidden form_source
+    var hidden = document.createElement('input');
+    hidden.type = 'hidden';
+    hidden.name = 'form_source';
+    hidden.value = FORM_SOURCE;
+    form.appendChild(hidden);
+
+    // Convert the styled .form-submit button to a real submit button.
+    // The original markup uses <button class="form-submit"> already, just
+    // ensure type=submit so default form submit fires our handler.
+    var submitBtn = form.querySelector('.form-submit');
+    if (submitBtn) {
+      submitBtn.setAttribute('type', 'submit');
+    }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var data = {};
+      new FormData(form).forEach(function(v, k) {
+        data[k] = (v || '').toString().trim();
+      });
+
+      if (!data.business_email) {
+        alert('Please enter a business email.');
+        return;
+      }
+
+      if (window._learnq) {
+        // Identify the profile and write custom properties
+        window._learnq.push(['identify', {
+          '$email': data.business_email,
+          '$first_name': data.first_name || '',
+          '$last_name': data.last_name || '',
+          '$phone_number': data.phone || '',
+          'Company': data.company_name || '',
+          'Form Source': data.form_source,
+          'Facility Type': data.facility_type || '',
+          'Practice Type': data.practice_type || '',
+          'Project Type': data.project_type || '',
+          'Primary Interest': data.primary_interest || '',
+          'Project Volume': data.project_volume || '',
+          'Budget Range': data.budget_range || '',
+          'Project Details': data.project_details || ''
+        }]);
+
+        // Fire the metric event the Klaviyo flow listens for
+        window._learnq.push(['track', 'Submitted B2B Quote', {
+          'Form Source': data.form_source,
+          'Company': data.company_name || ''
+        }]);
+      }
+
+      // Replace form with a success message
+      formWrap.innerHTML =
+        '<div style="padding:60px 20px;text-align:center;">' +
+        '<div style="font-family:\'Cormorant Garamond\',serif;font-size:28px;color:#c9a84c;margin-bottom:14px;">Thank you — your inquiry has been received.</div>' +
+        '<div style="font-size:14px;color:#a8a099;line-height:1.7;max-width:480px;margin:0 auto;">A commercial specialist will reach out within 1 business day. For urgent matters call <a href="tel:6025366593" style="color:#c9a84c;text-decoration:none;">(602) 536-6593</a>.</div>' +
+        '</div>';
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
+</script>

@@ -1,0 +1,451 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "dynamic_slideshow": {
+      "type": "dynamic-slideshow",
+      "blocks": {
+        "slide-1": {
+          "type": "slide",
+          "settings": {
+            "background_image": "shopify://shop_images/Untitled_design_65.png",
+            "title": "The Future of Wellness",
+            "text": "Science-backed solutions for peak living.",
+            "color": "#ffffff",
+            "link": "",
+            "text_alignment": "center",
+            "button_one_label": "Shop Now",
+            "button_one_link": "shopify://collections/shop-all",
+            "button_one_style": "primary",
+            "button_two_label": "",
+            "button_two_link": "",
+            "button_two_style": "secondary",
+            "show_overlay": true,
+            "overlay_color": "#000000",
+            "overlay_opacity": 13
+          }
+        }
+      },
+      "block_order": [
+        "slide-1"
+      ],
+      "settings": {
+        "enable_autoplay": true,
+        "autoplay_duration": 9,
+        "slideshow_width": "full",
+        "slideshow_height": "medium",
+        "slideshow_height_mobile": "x-large",
+        "slideshow_text_below_image": false
+      }
+    },
+    "dynamic_custom_liquid_tCexqy": {
+      "type": "dynamic-custom-liquid",
+      "name": "t:sections.custom_liquid.presets.custom_liquid.name",
+      "settings": {
+        "custom_liquid": ""
+      }
+    },
+    "dynamic_promo_mosaic_Ftmyw7": {
+      "type": "dynamic-promo-mosaic",
+      "blocks": {
+        "promotion_WB4fKM": {
+          "type": "promotion",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_2.png",
+            "title": "Relaxation",
+            "text": "Unwind with intention.",
+            "color": "#ffffff",
+            "block_link": "shopify://collections/relaxation",
+            "button_text": "Shop Collection",
+            "button_style": "primary",
+            "show_overlay": true,
+            "background": "#000000",
+            "opacity": 72
+          }
+        },
+        "promotion_VYx7Jz": {
+          "type": "promotion",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_66.png",
+            "title": "Detox",
+            "text": "Cleanse. Renew. Rejuvenate.",
+            "color": "#ffffff",
+            "block_link": "shopify://collections/detox-wellness",
+            "button_text": "Shop Collection",
+            "button_style": "primary",
+            "show_overlay": true,
+            "background": "#000000",
+            "opacity": 50
+          }
+        },
+        "promotion_PzpTqB": {
+          "type": "promotion",
+          "settings": {
+            "image": "shopify://shop_images/AdobeStock_1635576474.jpg",
+            "title": "Recovery",
+            "text": "Peak restoration at your fingertips.",
+            "color": "#ffffff",
+            "block_link": "shopify://collections/recovery",
+            "button_text": "Shop Collection",
+            "button_style": "primary",
+            "show_overlay": true,
+            "background": "#000000",
+            "opacity": 72
+          }
+        }
+      },
+      "block_order": [
+        "promotion_WB4fKM",
+        "promotion_VYx7Jz",
+        "promotion_PzpTqB"
+      ],
+      "name": "t:sections.mosaic.presets.mosaic.name",
+      "settings": {
+        "title": "",
+        "section_height": "small",
+        "text_alignment": "bottom-left",
+        "maintain_aspect_ratio": false,
+        "compress_blocks": false
+      }
+    },
+    "dynamic_collection_list_fD4AY4": {
+      "type": "dynamic-collection-list",
+      "blocks": {
+        "collection_twnWiJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "red-light-therapy",
+            "image": "shopify://shop_images/Untitleddesign_38.png",
+            "title": ""
+          }
+        },
+        "collection_dm6m6R": {
+          "type": "collection",
+          "settings": {
+            "collection": "pilates-reformers",
+            "image": "shopify://shop_images/Nanoprp.jpg",
+            "title": ""
+          }
+        },
+        "collection_kXzciF": {
+          "type": "collection",
+          "settings": {
+            "collection": "cold-plunge-tubs",
+            "title": ""
+          }
+        },
+        "collection_hbknFy": {
+          "type": "collection",
+          "settings": {
+            "collection": "saunas",
+            "title": ""
+          }
+        },
+        "collection_9qkpz3": {
+          "type": "collection",
+          "settings": {
+            "collection": "massage-chairs",
+            "image": "shopify://shop_images/Dios1288GR_d66d98ae-efd7-44a3-b6bf-249dd43fe642.png",
+            "title": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_twnWiJ",
+        "collection_dm6m6R",
+        "collection_kXzciF",
+        "collection_hbknFy",
+        "collection_9qkpz3"
+      ],
+      "name": "t:sections.collection_list.presets.collection_list.name",
+      "settings": {
+        "title": "Explore Our Products",
+        "thumbnail_columns_desktop": 5,
+        "thumbnail_columns_mobile": 2,
+        "image-crop": "circle",
+        "cta_label": "",
+        "cta_link": "",
+        "cta_button_style": "primary"
+      }
+    },
+    "dynamic_featured_collection_6x9xKh": {
+      "type": "dynamic-featured-collection",
+      "name": "t:sections.featured_collection.presets.featured_collection.name",
+      "settings": {
+        "title": "Shop The Essentials",
+        "layout": "slideshow",
+        "mobile_layout": "slideshow",
+        "collection": "shop-all",
+        "product_count": 14,
+        "cta_label": "",
+        "cta_button_style": "primary"
+      }
+    },
+    "dynamic_image_with_text_EpkEPc": {
+      "type": "dynamic-image-with-text",
+      "disabled": true,
+      "name": "t:sections.image_with_text.presets.image_with_text.name",
+      "settings": {
+        "section_heading": "Image with text",
+        "desktop_height": "natural",
+        "mobile_height": "natural",
+        "desktop_image_alignment": "left",
+        "mobile_image_alignment": "top",
+        "heading": "Image with text",
+        "subheading": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+        "text_alignment": "left",
+        "button_label": "Button",
+        "button_link": ""
+      }
+    },
+    "pxs_image_with_text_overlay_HhrrFc": {
+      "type": "pxs-image-with-text-overlay",
+      "name": "t:sections.image_with_text_overlay.presets.name",
+      "settings": {
+        "section_height": "medium",
+        "image": "shopify://shop_images/Untitled_design_67.png",
+        "title": "Welcome To Elite Recovery Wellness",
+        "text": "<p>At Elite Recovery Wellness, we believe true performance begins with restoration. Our mission is to help discerning individuals achieve their highest potential by integrating recovery, relaxation, and cutting-edge wellness into everyday life.</p>",
+        "content_position": "center-center",
+        "color": "#ffffff",
+        "overlay_background": "#000000",
+        "overlay_opacity": 59,
+        "link": "shopify://pages/about-us",
+        "button_text": "Learn More"
+      }
+    },
+    "dynamic_featured_product_UdXN9T": {
+      "type": "dynamic-featured-product",
+      "blocks": {
+        "title_Uge3Nx": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_WWdci3": {
+          "type": "price",
+          "settings": {}
+        },
+        "view_product_link_CqHF36": {
+          "type": "view-product-link",
+          "settings": {
+            "text": "View full details"
+          }
+        },
+        "form_wh7XLW": {
+          "type": "form",
+          "settings": {
+            "enable_local_pickup": false
+          }
+        }
+      },
+      "block_order": [
+        "title_Uge3Nx",
+        "price_WWdci3",
+        "view_product_link_CqHF36",
+        "form_wh7XLW"
+      ],
+      "name": "t:sections.featured_product.presets.featured_product.name",
+      "settings": {
+        "product": "acrylic-plunge-pool-with-integrated-chiller-heater-with-massage",
+        "gallery_aspect_ratio": "square",
+        "gallery_image_crop": false,
+        "gallery_thumbnail_position": "below",
+        "gallery_video_autoplay": true,
+        "gallery_video_looping": true,
+        "gallery_hover_zoom": "disabled"
+      }
+    },
+    "dynamic_countdown_timer_NerKGm": {
+      "type": "dynamic-countdown-timer",
+      "disabled": true,
+      "name": "t:sections.countdown_timer.presets.countdown_timer.name",
+      "settings": {
+        "section_height": "small",
+        "image": "shopify://shop_images/AdobeStock_1008248853.jpg",
+        "countdown_year": "2026",
+        "countdown_month": "03",
+        "countdown_day": "15",
+        "countdown_hour": "12",
+        "countdown_minute": "30",
+        "countdown_timer_background": true,
+        "countdown_timer_complete": false,
+        "countdown_timer_message": "<p>Hyperbaric Chambers are now available.</p>",
+        "product": "",
+        "title": "Hyperbaric Chambers",
+        "text": "<p>The wait is over.  Be the first to experience the next generation of advanced recovery.</p>",
+        "button_link": "shopify://collections/hyperbaric-chambers-1",
+        "button_label": "Shop Now",
+        "button_style": "primary",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 80,
+        "product_card_background_color": "#f5f3ed"
+      }
+    },
+    "dynamic_featured_collection_jj4nJi": {
+      "type": "dynamic-featured-collection",
+      "blocks": {
+        "title_card_NiP9J6": {
+          "type": "title_card",
+          "settings": {
+            "image": "shopify://shop_images/shutterstock_2449066943.jpg",
+            "text_alignment": "center-center",
+            "pre_heading": "Featured Collection",
+            "heading": "Saunas",
+            "text_color": "#ffffff",
+            "show_on_mobile": true,
+            "horizontal_size": "2",
+            "vertical_size": "2",
+            "enable_full_width_on_mobile": true,
+            "cta_label": "See more",
+            "overlay_color": "#000000",
+            "overlay_opacity": 50
+          }
+        }
+      },
+      "block_order": [
+        "title_card_NiP9J6"
+      ],
+      "name": "t:sections.featured_collection.presets.featured_collection.name",
+      "settings": {
+        "title": "",
+        "layout": "grid",
+        "mobile_layout": "grid",
+        "collection": "saunas",
+        "product_count": 6,
+        "cta_label": "",
+        "cta_button_style": "primary"
+      }
+    },
+    "pxs_newsletter_4PVGYJ": {
+      "type": "pxs-newsletter",
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "title": "The Future of Recovery",
+        "text": "<p>Elevated wellness, straight to your inbox.</p>",
+        "desktop_alignment": "left",
+        "mobile_alignment": "top"
+      }
+    },
+    "dynamic_highlights_banner": {
+      "type": "dynamic-highlights-banner",
+      "blocks": {
+        "highlight-1": {
+          "type": "highlight",
+          "disabled": true,
+          "settings": {
+            "icon": "icon-delivery-cart",
+            "title": "Free Shipping",
+            "text": "<p>On All Orders - US Orders</p>",
+            "link": "shopify://pages/shipping-policy"
+          }
+        },
+        "highlight-2": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-people",
+            "title": "Customer Service",
+            "text": "<p>Available Monday-Friday 9am-5pm (GMT-07:00)<br/><br/></p>",
+            "link": ""
+          }
+        },
+        "highlight-3": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-lock",
+            "title": "Secure Checkout",
+            "text": "<p>Encrypted, safe, and effortless payments.</p>",
+            "link": ""
+          }
+        },
+        "highlight-4": {
+          "type": "highlight",
+          "settings": {
+            "icon": "icon-thumbs-up",
+            "title": "Satisfaction Guarantee",
+            "text": "<p>Confidence in every purchase.</p>",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "highlight-1",
+        "highlight-2",
+        "highlight-3",
+        "highlight-4"
+      ],
+      "settings": {
+        "section_spacing": true,
+        "section_width": "content-width",
+        "icon_layout": "center",
+        "color": "#1d1d1d",
+        "icon_color": "#000000",
+        "background_color": "#f5f3ed",
+        "mobile_layout": "grid"
+      }
+    },
+    "dynamic_testimonials_EyDyWj": {
+      "type": "dynamic-testimonials",
+      "blocks": {
+        "testimonial_6XcjML": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": "5",
+            "text": "<p>\"Elite Recovery Wellness completely transformed our home. The cold plunge and sauna setup feels like a private spa retreat.”</p>",
+            "author": "<p>Jane</p>"
+          }
+        },
+        "testimonial_eWpyAD": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": "4.5",
+            "text": "<p>“I was looking for a turnkey recovery solution without wasting time researching dozens of options. ERW curated exactly what I needed, handled all logistics, and delivered a flawless experience.”</p>",
+            "author": "<p>Martin</p>"
+          }
+        },
+        "testimonial_VkqaTA": {
+          "type": "testimonial",
+          "settings": {
+            "star_rating": "5",
+            "text": "<p>\"I was hesitant making such a large purchase online, but Elite Recovery Wellness made it easy. Their communication, product knowledge, and post-purchase support exceeded expectations. I’d recommend them to anyone serious about recovery.\"</p>",
+            "author": "<p>Ed</p>"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_6XcjML",
+        "testimonial_eWpyAD",
+        "testimonial_VkqaTA"
+      ],
+      "disabled": true,
+      "name": "t:sections.testimonials.presets.testimonials.name",
+      "settings": {
+        "title": "Testimonials",
+        "image_crop": "circle",
+        "text_size": "medium"
+      }
+    }
+  },
+  "order": [
+    "dynamic_slideshow",
+    "dynamic_custom_liquid_tCexqy",
+    "dynamic_promo_mosaic_Ftmyw7",
+    "dynamic_collection_list_fD4AY4",
+    "dynamic_featured_collection_6x9xKh",
+    "dynamic_image_with_text_EpkEPc",
+    "pxs_image_with_text_overlay_HhrrFc",
+    "dynamic_featured_product_UdXN9T",
+    "dynamic_countdown_timer_NerKGm",
+    "dynamic_featured_collection_jj4nJi",
+    "pxs_newsletter_4PVGYJ",
+    "dynamic_highlights_banner",
+    "dynamic_testimonials_EyDyWj"
+  ]
+}
